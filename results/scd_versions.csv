@@ -1,0 +1,4 @@
+person_key,person_id,name,branch_name,plan,valid_from,valid_to,is_current
+686,654,tamaşaçı_654,Binəqədi,premium,2026-01-01,2026-07-01,False
+687,654,tamaşaçı_654,Nərimanov,standart,2026-07-01,2026-11-01,False
+688,654,tamaşaçı_654,Nərimanov,premium,2026-11-01,9999-12-31,True

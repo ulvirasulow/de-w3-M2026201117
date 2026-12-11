@@ -1,0 +1,36 @@
+erDiagram
+    DIM_DATE ||--o{ FACT_EVENT : date_key
+    DIM_BRANCH ||--o{ FACT_EVENT : branch_key
+    DIM_ITEM ||--o{ FACT_EVENT : item_key
+    DIM_PERSON ||--o{ FACT_EVENT : person_key
+    DIM_DATE { date date_key PK
+        int year_no
+        int month_no
+        string month_label
+    }
+    DIM_BRANCH { int branch_key PK
+        string branch_name
+    }
+    DIM_ITEM { int item_key PK
+        int item_id
+        string title
+        string category
+        int price_cents
+    }
+    DIM_PERSON { int person_key PK
+        int person_id
+        string name
+        string branch_name
+        string plan
+        date valid_from
+        date valid_to
+        boolean is_current
+    }
+    FACT_EVENT { int event_id PK
+        int person_key FK
+        int item_key FK
+        int branch_key FK
+        date date_key FK
+        int quantity
+        bigint revenue_cents
+    }
