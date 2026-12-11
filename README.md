@@ -13,8 +13,3 @@ python src/analytics.py
 python src/index_benchmark.py
 python src/injection_demo.py
 python src/report.py
-```
-`load.py` rebuilds only the project's local warehouse tables. `results/` contains query outputs; raw data and database are ignored by Git. The injection demo uses only a disposable in-memory database.
-
-## Submission
-Draw the star schema on paper using `schema.mmd` as reference, write name, ID and date by hand, and save the photo in `screenshots/`. Include ID, whoami and date in terminal screenshots. Make genuine commits while reviewing and implementing DDL, loading, SCD and each query group (at least six). Run all scripts locally before submission. Do not submit unverified timings.
